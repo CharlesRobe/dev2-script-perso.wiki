@@ -1,0 +1,1 @@
+conversation chatgpt : https://chatgpt.com/c/675dc676-6d38-8010-9f6a-2cfc7770a3d5
